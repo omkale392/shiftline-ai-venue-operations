@@ -1,0 +1,174 @@
+[print]
+Kiosk receipt is jammed again
+Ticket printer keeps eating the paper
+Torn slips in the output tray
+Nothing printed after the transaction
+Receipt roll is empty
+Still printing totally blank tickets
+Thermal head leaves white stripes across receipts
+Kiosk isn't issuing the paper ticket
+Paper feed gets stuck every few minutes
+Paper jam on the receipt machine
+Stubs are coming out unreadable
+Receipt won't cut after printing
+Roll is stuck in the slot
+Two slips printed on top of each other
+Ticket fails to print
+Changed the paper and printer still jams
+Thermal printer shows a cutter error
+Printer unplugged in the lobby
+Printer is offline after reload
+Printer says paper out with a new roll
+Till ran out of receipt paper
+Blurry text on every slip
+The printer door is stuck closed
+Kiosk receipt has faded ink
+Jam in the ticket dispenser again
+Cannot get a paper copy
+Tickets all coming out crumpled
+Paper keeps tearing halfway
+[network]
+Wifi keeps dropping out
+Wireless access point showing a red status light
+No internet on the whole floor
+Several terminals offline together
+Devices have lost connection to the network
+Network lag at reception
+Disconnected from the server
+Router rebooted but the link is down
+Weak wifi signal near the entrance
+No ethernet connection on this terminal
+Cannot connect to the network again
+Wireless service is intermittent
+Guest wi fi is not available
+The internet went down
+Kiosks keep disconnecting from wifi
+Internet connectivity is patchy
+Connection to central server lost
+The wireless network is very slow
+Switch has no uplink
+Cannot reach the server from this kiosk
+Terminals dropped offline after a network change
+Broadband is out
+No signal at the access point
+LAN cable port seems broken
+Kiosk is offline
+No internet but screen works
+Online connection failed
+Network timed out on the device
+[display]
+Screen flickering on the lobby kiosk
+Monitor goes black at random
+Screen is frozen again
+No picture on the wall display
+Touch screen is unresponsive
+Image showing coloured lines
+The display went dark
+Kiosk screen stuck on the loading page
+White screen after boot
+Touch controls do not respond
+Brightness keeps changing
+Cracked monitor showing distorted picture
+The screen is blank but power light is on
+Frozen display in the middle of the floor
+Touch panel not accepting taps
+Kiosk has a blue screen
+Blank screen on the terminal
+Cannot see anything on the monitor
+Touchscreen stopped working
+Horizontal lines on the display
+The image is upside down
+Display panel has dead pixels
+Cannot tap any of the buttons on screen
+The glass on the touchscreen is cracked
+The panel is flashing
+Monitor won't wake from sleep
+Device shows a black screen
+Blurry image on the TV
+[payment]
+Card reader rejects every card
+Contactless payment failing again
+Chip and pin failed at checkout
+Payment terminal showing an error
+Customer says they were charged twice
+Card payments are not going through
+Refund still pending on the till
+Contactless tap declined
+Payment appears twice on bank app
+Debit card not recognised at the reader
+Terminal rejecting valid cards
+No confirmation after paying
+Card machine offline when paying
+Payment won't complete
+The transaction timed out
+Payment reader not detecting contactless
+PDQ asks customer to pay again
+Tap to pay isn't responding
+Chip reader jammed
+Checkout says payment declined
+Contactless reader has lost connection
+Bank debit with no successful transaction
+Customer paid but balance didn't update
+Transaction duplicated
+POS rejected payment
+Apple Pay not working
+Double charge at reception
+Refund not showing in account
+[facilities]
+Light in lobby is broken
+Air conditioning has stopped
+The front door will not close
+Loose chair in the seating area
+Tap dripping in washroom
+Heating has failed on the upper floor
+The door lock is stiff
+Spill on the lobby floor
+Water leak near the entrance
+Air con unit making a loud noise
+Back office is too warm
+Broken ceiling light
+Carpet is loose by the stairs
+Damaged sign at front door
+Table leg is wobbly
+Toilet is blocked
+Sink is leaking in the bathroom
+Ventilation fan needs service
+Main entrance door sticking
+Bathroom needs cleaning
+Lights flickering in the corridor
+Air conditioning blowing hot air
+Window latch broken
+Floor tile needs replacing
+Blocked drain near the counter
+The light bulb needs replacing
+Damaged stool by the front desk
+Door handle loose
+[safety]
+Fire alarm sounding by the entrance
+Smoke coming from behind the kiosk
+There are sparks from the socket
+Customer injury on the stairs
+Exposed wiring in the lobby
+Someone has fallen on the floor
+Blocked fire exit at the back
+Electrical burning smell
+Strong smell of gas
+An urgent medical emergency
+Emergency exit obstructed
+The monitor is smoking
+Equipment overheating and smells burnt
+Guest slipped and hurt their arm
+Water on a power socket
+There is a fire in the building
+Dangerous electrical cable on show
+Smoke alarm went off
+Burning plastic from the device
+Visitor has collapsed
+Flames seen near the machine
+Somebody got an electric shock
+Power lead is sparking
+Fire door blocked by boxes
+A guest has been injured
+Live wire sticking out
+Broken glass across the walkway
+Plug is melting
